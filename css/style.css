@@ -1,0 +1,201 @@
+body {
+  font-family: "Poppins", sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  background-color: #f8f8f8;
+}
+
+img {
+  width: 100%;
+  max-width: 700px;
+  height: auto;
+  border-radius: 30px;
+}
+
+nav {
+  text-align: center;
+  margin-top: 30px;
+  margin-bottom: 40px;
+  margin-left: 100px;
+  /* margin-top:30; flytter menuen lidt ned */
+}
+
+/* links i menuen */
+nav a {
+  text-decoration: none;
+  color: #333;
+  padding: 10px 30px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+/*effekt når musen holdes over menu-link*/
+nav a:hover {
+  background-color: #ddf5ec;
+  color: #333;
+}
+
+/*effekt når der klikkes på menupunkt*/
+nav a:active,
+nav a :active {
+  background-color: #333;
+  color: white;
+  box-shadow: 0 2px 6px rgba(74, 58, 255, 0.3);
+}
+
+h1 {
+  margin-bottom: 30px;
+  text-align: center;
+  font-weight: 700;
+}
+
+img {
+  border-radius: 20px;
+  margin-bottom: 20px;
+  margin-right: 40px;
+}
+
+.logo {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.logo h2 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 500;
+}
+/* navn under */
+.logo p {
+  margin: 0;
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #666;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 80px;
+}
+/*tekstomåde*/
+.hero-tekst {
+  flex: 1;
+  text-align: left;
+  padding-left: 0;
+  margin-left: 0;
+  font-weight: 400;
+}
+
+.hero-tekst h1 {
+  font-size: 38px;
+  margin-bottom: 10px;
+  text-align: left;
+}
+/*brødtekst på forsiden*/
+.hero-tekst p {
+  text-align: left;
+  max-width: 450px;
+  line-height: 1.6;
+  font-size: 16px;
+  flex: 1;
+  color: #444;
+  line-height: 1.8;
+}
+
+.hero img {
+  width: 600px;
+  height: auto;
+}
+
+/*placerer tekst og billede ved siden af hinanden*/
+.hero {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 100px;
+  padding: 80px 40px 60px;
+}
+
+.tema-indhold {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.tema-indhold h1 {
+  padding-bottom: 100px;
+}
+
+.tema-indhold p {
+  line-height: 1.7;
+}
+
+footer {
+  text-align: center;
+  margin-top: 80px;
+  padding: 20px;
+  color: #666;
+}
+
+.menu-knap {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+  }
+
+  nav {
+    margin-left: 0;
+    text-align: center;
+  }
+
+  nav a {
+    display: block;
+    margin: 10px 0;
+  }
+
+  h1 {
+    font-size: 32px;
+    text-align: center;
+  }
+
+  .tema-indhold {
+    padding: 20px;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .menu-knap {
+    display: block;
+  }
+
+  .logo {
+    text-align: left;
+  }
+
+  nav {
+    display: none;
+  }
+
+  nav.vis {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+}
